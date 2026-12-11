@@ -76,4 +76,4 @@
 * [Understanding Systemd](understanding-systemd/README.md)
   * [Masking Services](understanding-systemd/masking-services.md)
 * [Scheduling Options (Cron, Systemd)](scheduling-options-cron-systemd.md)
-* [Managing Temporary Files](managing-temporary-files.md)
+* [Temporary Files (tmp)](temporary-files-tmp.md)
